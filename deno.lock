@@ -1,0 +1,40 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@std/async@^1.5.0": "1.5.0",
+    "jsr:@std/data-structures@^1.1.1": "1.1.1",
+    "jsr:@std/yaml@1": "1.1.2",
+    "jsr:@um7a/config-loader@^1.0.4": "1.0.4",
+    "jsr:@um7a/cui-widgets@^1.0.1": "1.0.1"
+  },
+  "jsr": {
+    "@std/async@1.5.0": {
+      "integrity": "4c1f22d287a17ad7d8643b1952bc5a4d21e5d8b68dc8c20d8268eecc69096e82",
+      "dependencies": [
+        "jsr:@std/data-structures"
+      ]
+    },
+    "@std/data-structures@1.1.1": {
+      "integrity": "7e1fcf19771fb9c6dbcd7f65039d6d42ef8dc023cfbc0c4cdc74b24e09229380"
+    },
+    "@std/yaml@1.1.2": {
+      "integrity": "de612653c036749ba2044165e316f52412b0f0698afffb7ee80b5331d6d2abae"
+    },
+    "@um7a/config-loader@1.0.4": {
+      "integrity": "9fb3a1caddb9c815f2d3bc768a52ba12cf0118f81578daff12ed6b4f8f5fd8af",
+      "dependencies": [
+        "jsr:@std/yaml"
+      ]
+    },
+    "@um7a/cui-widgets@1.0.1": {
+      "integrity": "f27655a13a1fbcaf69f869f32f0bd1a544e37dc4080b314eca1ed0d3e60e35ce"
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@std/async@^1.5.0",
+      "jsr:@um7a/config-loader@^1.0.4",
+      "jsr:@um7a/cui-widgets@^1.0.1"
+    ]
+  }
+}
